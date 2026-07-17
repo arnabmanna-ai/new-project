@@ -1,0 +1,6 @@
+{
+  "name": "Retail Sales Intelligence Dashboard",
+  "description": "An interactive dashboard for analyzing weekly retail sales performance across multiple stores, regions, and categories using uploaded retail_weekly_sales.xlsx and store_master.xlsx datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
